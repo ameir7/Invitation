@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>RSVP</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="details.html">Details</a></li>
+                <li><a href="rsvp.html">RSVP</a></li>
+                <li><button type="button" id="dark-toggle" class="dark-btn">Toggle dark mode</button></li>
+            </ul>
+        </nav>
+
+        <header class="hero">
+            <h1>RSVP</h1>
+        </header>
+
+        <main>
+
+            <section>
+                <form id="rsvp-form" novalidate>
+
+                    <h2>Personal Information</h2>
+
+                    <div class="field">
+                        <label for="fname">First Name:</label>
+                        <input type="text" id="fname">
+                    </div>
+                    <div class="field">
+                        <label for="lname">Last Name:</label>
+                        <input type="text" id="lname">
+                    </div>
+                    <div class="field">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email">
+                    </div>
+                    <div class="field">
+                        <label for="city">What city/town are you from?</label>
+                        <select id="city">
+                            <option>Boston</option>
+                            <option>Framingham</option>
+                            <option>Natick</option>
+                            <option>Waltham</option>
+                            <option>Newton</option>
+                            <option>Lexington</option>
+                            <option>Bedford</option>
+                            <option>Arlington</option>
+                            <option>Cambridge</option>
+                            <option>Watertown</option>
+                            <option>Brookline</option>
+                            <option>Belmont</option>
+                            <option>Wellesley</option>
+                            <option>Needham</option>
+                            <option>Franklin</option>
+                        </select>
+                    </div>
+
+                    <h3>Will you be attending?</h3>
+                    <div class="field choices">
+                        <span>
+                            <input type="radio" id="Yes" name="reply">
+                            <label for="Yes">Yes</label>
+                        </span>
+                        <span>
+                            <input type="radio" id="No" name="reply">
+                            <label for="No">No</label>
+                        </span>
+                    </div>
+
+                    <h3>What are you bringing? (check all that apply):</h3>
+                    <div class="field choices">
+                        <span>
+                            <input type="checkbox" id="Snacks">
+                            <label for="Snacks">Snacks</label>
+                        </span>
+                        <span>
+                            <input type="checkbox" id="Drinks">
+                            <label for="Drinks">Drinks</label>
+                        </span>
+                        <span>
+                            <input type="checkbox" id="Water">
+                            <label for="Water">Water</label>
+                        </span>
+                    </div>
+                    <div class="field">
+                        <label for="Other">Other:</label>
+                        <textarea id="Other" name="Other" rows="2"></textarea>
+                    </div>
+
+                    <button type="submit">Send</button>
+                    <p id="message" role="status"></p>
+
+                </form>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Celtics Season-Opening Watch Party at the Majestic 7, Watertown</p>
+        </footer>
+
+    </body>
+</html>
